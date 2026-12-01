@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/**/*.ts"],
+  "exclude": [
+    "test/**/*.ts",
+    "src/**/tests/**/*.ts",
+    "src/core/module-ai/documentation/services/analysis-documentation-draft/**/*.base.ts",
+    "node_modules",
+    "dist"
+  ]
+}

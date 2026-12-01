@@ -1,0 +1,2 @@
+export const REQUIREMENTS_EVIDENCE_TEXT_FRAGMENT_MAX_LENGTH = 180;
+export const REQUIREMENTS_EVIDENCE_LINK_PROTOCOLS = new Set(["http:", "https:"]);

@@ -1,0 +1,11 @@
+export const SOURCE_EVIDENCE_SEGMENT_MAX_CHARS = 560;
+
+export const SOURCE_EVIDENCE_SEGMENT_MIN_CHARS = 8;
+
+export const SOURCE_EVIDENCE_HASH_ALGORITHM = "sha256";
+
+export const SOURCE_EVIDENCE_HASH_HEX_LENGTH = 18;
+
+export const SOURCE_EVIDENCE_ID_PREFIX = "evidence";
+
+export const SOURCE_EVIDENCE_FALLBACK_DOCUMENT_LABEL = "Документация";

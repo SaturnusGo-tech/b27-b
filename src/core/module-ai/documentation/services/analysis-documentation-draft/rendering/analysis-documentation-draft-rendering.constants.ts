@@ -1,0 +1,3 @@
+export const MAX_SECTION_ITEMS = 12;
+export const MAX_REFERENCE_SUMMARY_CHARS = 240;
+export const MAX_LONG_TEXT_CHARS = 900;

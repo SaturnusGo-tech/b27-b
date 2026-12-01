@@ -1,0 +1,144 @@
+version: 1
+environment: staging
+
+servers:
+  tracker:
+    enabled: true
+    label: Workspace issues
+    transport: internal_boundary
+    url:
+    readonlyMode: false
+    mutableOperationsEnabled: true
+
+  wiki:
+    enabled: true
+    label: Workspace documents
+    transport: internal_boundary
+    url:
+    readonlyMode: false
+    mutableOperationsEnabled: true
+
+  tms:
+    enabled: true
+    label: Workspace test cases
+    transport: internal_boundary
+    command:
+    args: []
+    readonlyMode: false
+    mutableOperationsEnabled: true
+
+  figma:
+    enabled: false
+    label: Figma MCP
+    transport: streamable_http
+    url: http://figma-mcp:8080/mcp
+    readonlyMode: true
+    mutableOperationsEnabled: false
+
+  miro:
+    enabled: false
+    label: Miro MCP
+    transport: streamable_http
+    url: http://miro-mcp:8080/mcp
+    readonlyMode: true
+    mutableOperationsEnabled: false
+
+  devtools:
+    enabled: false
+    label: SOVA DevTools MCP
+    transport: streamable_http
+    url: http://devtools-mcp:8080/mcp
+    readonlyMode: true
+    mutableOperationsEnabled: false
+
+  vlm:
+    enabled: true
+    label: SOVA VLM Tool
+    transport: internal_boundary
+    url:
+    readonlyMode: true
+    mutableOperationsEnabled: false
+
+tools:
+  tracker_mcp_issue_reader:
+    enabled: true
+    provider: sova_internal
+    server: tracker
+    externalToolNames: []
+    description: Reads issues and relationships from the workspace catalog.
+
+  tracker_mcp_result_task_publication:
+    enabled: true
+    provider: sova_internal
+    server: tracker
+    externalToolNames: []
+    description: Saves the analysis task report for its session owner.
+
+  wiki_mcp_page_reader:
+    enabled: true
+    provider: sova_internal
+    server: wiki
+    externalToolNames: []
+    description: Checks existing documents for the authenticated owner.
+
+  wiki_mcp_documentation_publication:
+    enabled: true
+    provider: sova_internal
+    server: wiki
+    externalToolNames: []
+    description: Exports a Markdown document after consent and root checks.
+
+  tms_mcp_test_cases_reader:
+    enabled: true
+    provider: sova_internal
+    server: tms
+    externalToolNames: []
+    description: Reads test case examples from the workspace catalog.
+
+  tms_mcp_test_cases_publication:
+    enabled: true
+    provider: sova_internal
+    server: tms
+    externalToolNames: []
+    description: Exports generated test cases as JSON.
+
+  figma_mcp_design_reader:
+    enabled: false
+    provider: mcp_server
+    server: figma
+    externalToolNames:
+      - read_file
+      - read_frame
+      - read_comments
+    description: Future design evidence reader for Figma files, frames and comments.
+
+  miro_mcp_board_reader:
+    enabled: false
+    provider: mcp_server
+    server: miro
+    externalToolNames:
+      - read_board
+      - read_items
+      - read_comments
+    description: Future board evidence reader for Miro diagrams and workflow maps.
+
+  devtools_mcp_ui_inspector:
+    enabled: false
+    provider: mcp_server
+    server: devtools
+    externalToolNames:
+      - dom_snapshot
+      - network_log
+      - console_errors
+      - accessibility_tree
+    description: Future UI technical evidence reader for DOM, network, console and accessibility.
+
+  vlm_visual_reader:
+    enabled: true
+    provider: model
+    server: vlm
+    externalToolNames:
+      - analyze_visual_sources
+      - read_image_attachment
+      - extract_visual_evidence
+    description: Multimodal VLM reader for screenshots, image attachments, diagrams and visual evidence.
