@@ -100,6 +100,10 @@ xychart-beta
 | [Deployment and configuration](docs/operations.md) | Run the release build, split out workers, configure credentials, and diagnose a stalled run. |
 | [Visual evidence](docs/visual-evidence.md) | Configure image analysis and browser trace independently. |
 
+## Contact
+
+For questions about SOVA, integrations, or consulting, contact Mercury Rucks at [mercury@saturnusgo.com](mailto:mercury@saturnusgo.com).
+
 ## License
 
 Copyright (c) 2026 Mercury Rucks. Licensed under the [MIT License](LICENSE).
