@@ -1,6 +1,7 @@
 {
   "name": "sova-analysis-backend",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "Production-grade backend for source-aware QA analysis sessions.",
   "scripts": {

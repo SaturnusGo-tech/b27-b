@@ -99,3 +99,7 @@ xychart-beta
 | [Workspace inputs and publication](docs/workspace.md) | Supply your own issues and understand where artifacts are stored. |
 | [Deployment and configuration](docs/operations.md) | Run the release build, split out workers, configure credentials, and diagnose a stalled run. |
 | [Visual evidence](docs/visual-evidence.md) | Configure image analysis and browser trace independently. |
+
+## License
+
+Copyright (c) 2026 Mercury Rucks. Licensed under the [MIT License](LICENSE).
